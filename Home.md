@@ -1,1 +1,22 @@
-Welcome to the BattleShip wiki!
+##User interface 
+*  The players place a ship by performing following steps:
+  1. Clicking the left-mouse button on the target ship 
+  2. Moving it around within the board by moving mouse within the board
+  3. Place the ship by clicking the left-mouse button again
+    1. If the ship is placed within the board (no part of the ship stays outside the board), the sound of successful placing is played
+    2. If there is a part of the ship stays outside the board or it overlaps another ship then the ship won’t be placed. The player has to place the ship again and the sound of fail placing is played
+*  When a ship is placed, the images represents for that ship will appears on the board
+*  To delete a ship on the board:
+   1.  Move the mouse over the target ship
+   2.  Holding left-mouse button 
+   3.  Moving the ship within the board by mouse
+   4.	Release the left-mouse button to place the ship. 
+     *  Caution: The ship is only placed if it’s placed legally 
+Once the player finishing placing given ships, pressing Start button to start the game
+* For each round, the player clicks on an enemy board’s grid to hit that position. 
+  1.  If there is a part of enemy ship on that position, a quick message “You hit the ship” appears and the success hitting sound is played
+  2.  Else, a quick message “Miss” appears and the fail hitting sound is played. 
+* If the player hit all parts of an enemy’s ship, the images of that ship destroyed will appear and there is an animation for the explosion. The sound of a blowing ship will be also played. 
+
+
+
