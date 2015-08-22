@@ -4,6 +4,8 @@
 CONG MINH NGUYEN – student id: 4985842  
 Quang Huynh – studentID:  100029500
 ## Title of the game: Battleship
+## Overview of Gameplay
+The aims of the game is to destroy all opponent's ships before player's ships are beaten down. There are 7 battle ships which has different size placed in a 10 x 10 Square. In their turn, players choose a spot on the grid to "fire" at that position. If there is a opponent's ship placed on that spot, the ship is hit. If the ship's fully hit, it will be destroyed.
 ##Gamescreen and flow
 [[gameflow.png]]
 ##User interface 
