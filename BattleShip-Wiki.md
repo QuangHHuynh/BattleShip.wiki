@@ -20,5 +20,22 @@ Once the player finishing placing given ships, pressing Start button to start th
   2.  Else, a quick message “Miss” appears and the fail hitting sound is played. 
 * If the player hit all parts of an enemy’s ship, the images of that ship destroyed will appear and there is an animation for the explosion. The sound of a blowing ship will be also played. 
 
+##Asset
+### Audio: 
+-	Splashes
+-	Gun firing: Sound of player fires a shot.
+-	Sound of shot is hit.
+-	Sound of the shot is missed.
+-	Sound of winning the game
+-	Explosion: Sound of a ship is sunk
+-	Warning Siren: when a player make an illegal move.
+
+### Images:
+-	Four grids, two for each gamer.
+-	5 battleships.
+-	Red colour square
+-	White colour square
+
+***
 
 
