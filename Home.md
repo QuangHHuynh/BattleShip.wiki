@@ -1,3 +1,5 @@
+##Gamescreen and flow
+[[gameflow.png]]
 ##User interface 
 *  The players place a ship by performing following steps:
   1. Clicking the left-mouse button on the target ship 
