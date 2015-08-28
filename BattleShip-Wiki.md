@@ -28,6 +28,7 @@ Once the player finishing placing given ships, pressing Start button to start th
   2.  Else, a quick message “Miss” appears and the fail hitting sound is played. 
 * If the player hit all parts of an enemy’s ship, the images of that ship destroyed will appear and there is an animation for the explosion. The sound of a blowing ship will be also played. 
 
+## Gameplay
 Before the game is started, each player places the position of their ships on the ship. Players cannot know the position of the ships of their opponents.
 There are 5 types of ship which are determined by the number of squares on the grid.
 Rules for placing ships:
